@@ -1,0 +1,434 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #fff;
+    color: #001524;
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+.container {
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* HEADER */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #fff;
+    box-shadow: 0 4px 20px rgba(0, 168, 150, 0.08);
+    z-index: 1000;
+    padding: 15px 0;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: #001524;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #00A896;
+}
+
+.search-container {
+    flex: 1;
+    max-width: 750px;
+    margin: 0 40px;
+    position: relative;
+}
+
+.search-container input {
+    width: 100%;
+    padding: 18px 80px 18px 30px;
+    border: 1px solid #eee;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    background: #f8f9fa;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.search-container input:focus {
+    border-color: #00A896;
+}
+
+.search-container button {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    background: #00A896;
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.search-container svg {
+    width: 35px;
+    height: 35px;
+    fill: #fff;
+}
+
+.user-icons {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.user-icons a {
+    text-decoration: none;
+    color: #001524;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.user-icons a:hover {
+    color: #00A896;
+}
+
+.user-icons svg {
+    width: 35px;
+    height: 35px;
+    fill: #001524;
+    transition: fill 0.3s;
+}
+
+.user-icons a:hover svg {
+    fill: #00A896;
+}
+
+/* MAIN */
+main {
+    margin-top: 110px;
+    padding: 40px 0;
+}
+
+/* BANNER */
+.banner {
+    background: linear-gradient(rgba(0, 168, 150, 0.85), rgba(0, 168, 150, 0.85)), url('https://img.freepik.com/free-photo/fast-delivery-by-scooter-white-background_1187-14018.jpg') center/cover;
+    border-radius: 30px;
+    padding: 100px;
+    text-align: center;
+    color: #fff;
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 80px;
+}
+
+/* KATEGORIYALAR */
+section {
+    padding: 80px 0;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.6rem;
+    margin-bottom: 70px;
+    color: #001524;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 60px;
+    text-align: center;
+}
+
+.cat-card {
+    background: #f8f9fa;
+    border-radius: 30px;
+    padding: 50px;
+    box-shadow: 0 10px 30px rgba(0, 168, 150, 0.1);
+    transition: all 0.5s;
+}
+
+.cat-card:hover {
+    transform: translateY(-20px);
+    box-shadow: 0 25px 50px rgba(0, 168, 150, 0.25);
+}
+
+.cat-card img {
+    max-width: 160px;
+    max-height: 160px;
+    object-fit: contain;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+/* MAHSULOTLAR */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 70px;
+}
+
+.product-card {
+    background: #fff;
+    border-radius: 30px;
+    padding: 50px;
+    box-shadow: 0 15px 40px rgba(0, 168, 150, 0.15);
+    text-align: center;
+    transition: all 0.5s;
+}
+
+.product-card:hover {
+    transform: translateY(-20px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 400px;
+    object-fit: contain;
+    border-radius: 30px;
+    margin-bottom: 30px;
+}
+
+.price {
+    font-size: 2.8rem;
+    color: #00A896;
+    font-weight: 900;
+    margin: 30px 0;
+}
+
+.installment {
+    color: #007bff;
+    font-size: 1.3rem;
+    margin-bottom: 40px;
+}
+
+.add-to-cart {
+    background: #00A896;
+    color: #fff;
+    padding: 20px 60px;
+    border: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.4rem;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0, 168, 150, 0.3);
+    transition: all 0.4s;
+}
+
+.add-to-cart:hover {
+    background: #007b6b;
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 168, 150, 0.5);
+}
+
+/* SODIQLIK */
+.tiers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 70px;
+}
+
+.tier-card {
+    background: #f8f9fa;
+    border-radius: 30px;
+    padding: 60px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 168, 150, 0.15);
+    transition: all 0.5s;
+}
+
+.tier-card:hover {
+    transform: translateY(-15px);
+    background: #fff;
+}
+
+/* FORMALAR */
+.checkout-form,
+.contact-form {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #f8f9fa;
+    padding: 60px;
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(0, 168, 150, 0.15);
+}
+
+.form-group {
+    margin-bottom: 30px;
+}
+
+label {
+    display: block;
+    margin-bottom: 15px;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 20px;
+    border: 2px solid #eee;
+    border-radius: 20px;
+    font-size: 1.1rem;
+    transition: border 0.4s;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #00A896;
+}
+
+.submit-btn {
+    background: #00A896;
+    color: #fff;
+    padding: 20px 60px;
+    width: 100%;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.4rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0, 168, 150, 0.3);
+    transition: all 0.4s;
+}
+
+.submit-btn:hover {
+    background: #007b6b;
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 168, 150, 0.5);
+}
+
+/* FOOTER – ajralib turadi, oppoq emas */
+footer {
+    background: #f0f8f7; /* Yumshoq kulrang – oqdan farqli, ajralib turadi */
+    color: #001524;
+    padding: 80px 0 40px;
+    margin-top: 120px;
+    border-top: 6px solid #00A896; /* Yuqoridan qalin teal chiziq – footer ni ajratadi */
+    box-shadow: 0 -4px 20px rgba(0,168,150,0.08);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 60px;
+    margin-bottom: 60px;
+    text-align: left;
+}
+
+.footer-grid h4 {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    color: #00A896;
+    position: relative;
+    padding-bottom: 12px;
+}
+
+.footer-grid h4::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 80px;
+    height: 4px;
+    background: #00A896;
+    border-radius: 2px;
+}
+
+.footer-grid a {
+    display: block;
+    margin: 15px 0;
+    color: #001524;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: all 0.3s;
+    line-height: 1.6; /* Har bir link alohida qator */
+}
+
+.footer-grid a:hover {
+    color: #00A896;
+    padding-left: 12px;
+    font-weight: 500;
+}
+
+.footer-grid p {
+    margin: 15px 0;
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 40px;
+    border-top: 1px solid #ddd;
+    color: #666;
+    font-size: 0.95rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .footer-grid h4::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .footer-grid h4::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .header-inner {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .search-container {
+        margin: 0;
+        width: 100%;
+    }
+
+    .banner {
+        font-size: 2.4rem;
+        padding: 80px;
+    }
+
+    .products-grid,
+    .categories-grid,
+    .tiers-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
